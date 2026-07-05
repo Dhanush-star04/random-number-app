@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/random-number-app/static/css/main.f30313a1.css",
+    "main.js": "/random-number-app/static/js/main.6d4e8c65.js",
+    "static/js/453.357b50f7.chunk.js": "/random-number-app/static/js/453.357b50f7.chunk.js",
+    "index.html": "/random-number-app/index.html",
+    "main.f30313a1.css.map": "/random-number-app/static/css/main.f30313a1.css.map",
+    "main.6d4e8c65.js.map": "/random-number-app/static/js/main.6d4e8c65.js.map",
+    "453.357b50f7.chunk.js.map": "/random-number-app/static/js/453.357b50f7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f30313a1.css",
+    "static/js/main.6d4e8c65.js"
+  ]
+}
